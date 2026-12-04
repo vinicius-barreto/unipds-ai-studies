@@ -1,5 +1,5 @@
 import Fastify from "fastify";
-import { buildGraph } from "./nodes/graph.ts";
+import { buildGraph } from "./graph.ts";
 import { HumanMessage } from "@langchain/core/messages";
 
 const graph = buildGraph()
